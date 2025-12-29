@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vasanth M | Cyber Security Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --main:#00ffd5;
+  --accent:#ff0077;
+  --glass:rgba(255,255,255,0.08);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+  background:
+  linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.88)),
+  url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b");
+  background-size:cover;
+  background-attachment:fixed;
+  color:#fff;
+}
+
+.container{max-width:1100px;margin:auto;padding:25px;}
+
+header{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:25px;
+  margin-bottom:40px;
+}
+
+.photo-frame{
+  padding:6px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+}
+
+.profile-pic{
+  width:160px;
+  height:160px;
+  border-radius:50%;
+  object-fit:cover;
+  cursor:pointer;
+}
+
+section{
+  background:var(--glass);
+  backdrop-filter:blur(12px);
+  border-radius:18px;
+  padding:25px;
+  margin-bottom:25px;
+  animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(30px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+h1,h2{color:var(--main);margin-bottom:10px;}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+
+.gallery img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:14px;
+  transition:.4s;
+}
+.gallery img:hover{transform:scale(1.08);}
+
+button{
+  padding:10px 18px;
+  border:none;
+  border-radius:25px;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  font-weight:600;
+  cursor:pointer;
+}
+
+a{color:#00ffd5;word-break:break-all;}
+
+form input, form textarea{
+  width:100%;
+  padding:12px;
+  margin-bottom:12px;
+  border-radius:12px;
+  border:none;
+}
+
+#aiBox{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:260px;
+  background:#000;
+  border-radius:15px;
+  padding:15px;
+  z-index:9999;
+}
+
+#aiBox input{
+  width:100%;
+  padding:8px;
+  border-radius:10px;
+  border:none;
+  margin-bottom:8px;
+}
+
+footer{text-align:center;opacity:.7;margin-top:30px;}
+
+@media(max-width:600px){
+  header{justify-content:center;text-align:center;}
+  .profile-pic{width:140px;height:140px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <div class="photo-frame">
+    <img src="https://cdn.grapesjs.com/workspaces/cmjcenceh0b8s3s507kefsjgq/assets/eb2e7dd2-67d9-440e-81d5-0da86d203570__whatsapp-image-2025-12-27-at-2.07.39-pm.jpeg"
+    class="profile-pic" onclick="zoomPhoto()">
+  </div>
+
+  <div>
+    <h1>VASANTH M</h1>
+    <p>BE CSE – 3rd Year</p>
+    <p>🎓 Shree Venkadeshwara Hi-Tech Engineering College</p>
+    <p>📍 Location: Tamil Nadu, India</p>
+    <p>📞 8148189495 | ✉️ csevasanth65@gmail.com</p>
+    <button onclick="changeTheme()">🎨 Change Theme</button>
+  </div>
+</header>
+
+<section>
+<h2>About Me</h2>
+<p>
+I am a Computer Science Engineering student specializing in
+<strong>Cyber Security and Ethical Hacking</strong>.
+I have completed <strong>C and C++ training in CSC Company</strong> and
+participated in a <strong>National-level Hackathon</strong>.
+</p>
+</section>
+
+<section>
+<h2>College Gallery</h2>
+<div class="grid gallery">
+  <img src="https://www.svhec.com/wp-content/uploads/2024/09/banner-scaled.jpg" alt="College Image 1">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST7NKtauPTEL6boZB15wNT0rWgX9FcpIGXFg&s" alt="College Image 2">
+  <img src="https://svhec.com/facilities/campus/gal2.jpg" alt="College Image 3">
+</div>
+</section>
+
+<section>
+<h2>Cyber Security Skills & Tools</h2>
+<div class="grid">
+  <div class="box">Ethical Hacking</div>
+  <div class="box">Kali Linux & Parrot OS</div>
+  <div class="box">Nmap, Wireshark</div>
+  <div class="box">Burp Suite</div>
+  <div class="box">John The Ripper</div>
+  <div class="box">Wireless Wi-Fi Testing</div>
+</div>
+</section>
+
+<section>
+<h2>Social Links</h2>
+<p>Instagram: <a href="https://www.instagram.com/thala.vasanth511" target="_blank">https://www.instagram.com/thala.vasanth511</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/vasanth-m-282690375" target="_blank">https://www.linkedin.com/in/vasanth-m-282690375</a></p>
+<p>GitHub: <a href="https://github.com/vasanth511" target="_blank">https://github.com/vasanth511</a></p>
+</section>
+
+<section>
+<h2>Contact Me</h2>
+<form onsubmit="sendMsg(event)">
+  <input type="text" placeholder="Your Name" required>
+  <input type="email" placeholder="Your Email" required>
+  <textarea rows="4" placeholder="Your Message" required></textarea>
+  <button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+© 2025 | Vasanth M – Cyber Security Portfolio
+</footer>
+
+</div>
+
+<div id="aiBox">
+<strong>🤖 AI Assistant</strong><br><br>
+<input id="aiInput" placeholder="Ask about me...">
+<button onclick="askAI()">Ask</button>
+</div>
+
+<script>
+document.addEventListener("contextmenu",e=>{
+  e.preventDefault();
+  alert("⚠️ Right click disabled. Content protected.");
+});
+
+let theme=false;
+function changeTheme(){
+  theme=!theme;
+  document.documentElement.style.setProperty('--main',theme?'#f9d423':'#00ffd5');
+  document.documentElement.style.setProperty('--accent',theme?'#ff4e50':'#ff0077');
+}
+
+function askAI(){
+  let t=document.getElementById("aiInput").value.toLowerCase();
+  let r="Hello 😊";
+  if(t.includes("college")) r="I study at Shree Venkadeshwara Hi-Tech Engineering College in Tamil Nadu.";
+  if(t.includes("skill")) r="My main skill is Ethical Hacking.";
+  if(t.includes("linux")) r="I use Kali Linux and Parrot OS for security practice.";
+  speechSynthesis.speak(new SpeechSynthesisUtterance(r));
+  alert("🤖 "+r);
+}
+
+function sendMsg(e){
+  e.preventDefault();
+  alert("✅ Thank you! Your message has been sent.");
+}
+
+function zoomPhoto(){
+  window.open(document.querySelector('.profile-pic').src,'_blank');
+}
+
+window.addEventListener("beforeunload",e=>{
+  e.returnValue="Thank you for visiting my portfolio!";
+});
+</script>
+
+</body>
+</html>
